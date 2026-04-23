@@ -18,6 +18,6 @@ input.onButtonPressed(Button.A, function () {
         DigitalPin.P2,
         PingUnit.Centimeters
     )
-    basic.showNumber(distanceToObject)
+    basic.showString(distanceToObject + 'cm')
     basic.showIcon(IconNames.Happy)
 })
